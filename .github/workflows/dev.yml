@@ -68,6 +68,7 @@ jobs:
       with:
         name: python-package-distributions
         path: dist/
+        retention-days: 1
 
   publish-to-testpypi:
     name: Publish to TestPyPI
