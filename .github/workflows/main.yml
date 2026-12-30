@@ -103,6 +103,7 @@ jobs:
       with:
         name: python-package-distributions
         path: dist/
+        retention-days: 5
 
   publish-to-pypi:
     name: Publish to PyPI
